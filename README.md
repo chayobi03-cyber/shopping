@@ -30,6 +30,12 @@
 11. [IMPLEMENTATION_ROADMAP.md](IMPLEMENTATION_ROADMAP.md) — 단계별 구현 계획과 비용 산식
 12. [TOOL_EVALUATION.md](TOOL_EVALUATION.md) — 도구 후보 및 선정 기준
 
+### Research history and feedback
+
+13. [LESSONS_LEARNED.md](LESSONS_LEARNED.md) — 조사 및 구매 경험 개선 규칙
+14. [NEPA 롱다운 조사 (2026-12-30)](research/2026-12-30_NEPA_LONG_DOWN.md) — 비교·근거 포인터·미확인 항목·세션 종료
+15. [PRODUCT_EXPERIENCE.md](feedback/PRODUCT_EXPERIENCE.md) — 실제 구매자 후기 (품번 미확인 시 별도 유지)
+
 ## End-to-end workflow
 
 Requirement → Product Identity → Source Discovery → Evidence Collection → Normalization → Verification → Quality Evaluation → Comparison → Human Approval → Report
